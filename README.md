@@ -1,4 +1,5 @@
 # IR-MB OSD — Red Protocol EN | FA Toggle
+n![IR-MB OSD preview](assets/preview.png)
 
 Minimal sliding `EN | FA` keyboard layout OSD for KDE Plasma 6 (Wayland), styled in the **Red Protocol** palette (`#060F16` / `#25D8DF` / `#FF3344`).
 
